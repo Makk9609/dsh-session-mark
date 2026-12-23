@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "会话标记",
+    "description": "给左侧会话列表加上淡淡的底纹或手绘小标记，方便区分不同会话。",
+    "detail": "docs/DETAIL.zh.md"
+  }
+}
